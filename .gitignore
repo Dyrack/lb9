@@ -1,0 +1,25 @@
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+
+# pytest
+.pytest_cache/
+
+# virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# coverage (если вдруг добавишь)
+.coverage
+htmlcov/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
